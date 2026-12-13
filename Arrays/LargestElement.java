@@ -21,5 +21,6 @@ public class LargestElement {
             }
         }
         System.out.println("Largest Element in the array: " +max);
+        sc.close();
     }
 }

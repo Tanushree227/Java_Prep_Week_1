@@ -24,5 +24,6 @@ public class problem10 {
         {
             System.out.print(mean - arr[i]+ " ");
         }
+        sc.close();
     }
 }

@@ -44,5 +44,6 @@ public class problem9 {
         for(int i = 0; i < k; i++) {
             System.out.print(unique[i] + " ");
         }
+        sc.close();
     }
 }

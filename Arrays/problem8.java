@@ -45,5 +45,6 @@ public class problem8 {
         }
         System.out.println("\nThe largest element = " + largest + ", location = (" + maxRow + ", " + maxCol + ")");
         System.out.println("The smallest element = " + smallest + ", location = (" + minRow + ", " + minCol + ")");
+        sc.close();
     }
 }
